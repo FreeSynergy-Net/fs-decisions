@@ -13,3 +13,5 @@ Open items for this repo. Done = tick the line in the same commit that does the 
 - [ ] 21.12. Terminfindung visibility and retention settings · Creator sets anonymous or public at creation; results are kept fully, as result only, or not at all, chosen per period; the person who sets the end date confirms it and sends it as message or to-do
 - [ ] 21.12. Decide whether the old decisions program is kept as a known build failure or only needs a pin fix before the new gate lands (main does not build: Tone and icon missing in simple decisions; the program will be replaced anyway) · proposed repo: fs-decisions (repo not in the list) (decision needed)
 - [ ] 21.12. Own replacement cut for fs-decisions (RF-3) · After tag 0.0.16 the decisions program gets its own replacement cut; part of the old-patterns wave.
+- [ ] 21.12. No main branch and two security reviews · The repos fs-decisions and fs-server have no main branch; one review each is planned (decisions base, server).
+- [ ] 21.12. fs-decisions main does not translate · Tone and icon are missing in fs-decisions-simple, so the gate doors would be red there.
