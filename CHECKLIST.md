@@ -13,3 +13,16 @@ Open items for this repo. Done = tick the line in the same commit that does the 
 - [ ] 21.12. Terminfindung visibility and retention settings · Creator sets anonymous or public at creation; results are kept fully, as result only, or not at all, chosen per period; the person who sets the end date confirms it and sends it as message or to-do
 - [ ] 21.12. Decide whether the old decisions program is kept as a known build failure or only needs a pin fix before the new gate lands (main does not build: Tone and icon missing in simple decisions; the program will be replaced anyway) · proposed repo: fs-decisions (repo not in the list) (decision needed)
 - [ ] 21.12. Own replacement cut for fs-decisions (RF-3) · After tag 0.0.16 the decisions program gets its own replacement cut; part of the old-patterns wave.
+
+## Cards from the old central list (audit 23.12.2026; triage by the owner)
+
+### Converting every program (blueprint and forms, no own code)
+- [ ] Create a main branch for the decisions repo, which has none yet.
+
+### Scaffold and blueprint (2)
+- [ ] Decide: is the fs-decisions main build failure (missing `Tone` and `icon`) an old-stock exception or a pin fix, before the new gate lands?
+- [ ] Create `main` with a first review YES and green CI in the repos that lack it (fs-decisions, fs-settings), and make it the default branch.
+- [ ] Decide: accept the proposed cut that moves decisions and surveys logic out of `fs-forms-core` into modules `fs-module-survey` and `fs-module-decision`.
+
+### Up front (8e, 02.12.)
+- [ ] Set main as the default branch in fs-module-decision, fs-decisions and fs-server, whose pull requests currently target a branch without the trigger.
